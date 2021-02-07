@@ -19,7 +19,7 @@ I built this on VS2017 using the Nuget packages for OpenCVSharp and NumSharp Lit
 ### What about *nix systems?
 No. I am not supporting *nix systems. 
 
-You have a few options. The easiest is to just run a VM. It's all CPU-based anyhow, so there shouldn't be too much of a performance hit. You could try wine, but Wine is hilariously awful, esp when trying to run something modern like WPF. The last, but most solid thing you can try to do, is to port the UI to WinForms and re-build with Mono. Remapping the event handlers in MainWindow.xaml.cs to a WinForms app should be trivial if you mirror the controls.
+You have a few options. The easiest is to just run a VM. It's all CPU-based anyhow, so there shouldn't be too much of a performance hit. You could try Wine, but Wine is hilariously awful, esp when trying to run something modern like WPF. The last, but most solid thing you can try to do, is to port the UI and re-build with Mono. Remapping the event handlers in MainWindow.xaml.cs to WinForms or Avalonia should be trivial if you mirror the controls. At some point, MAUI will come out and I might make a jump to that.
 
 ### What about GPUs?
 Everything runs on CPU and it frankly feels fast enough. The bottleneck here is the human checking the output. The code _does_ make use of multithreading on CPU when it can.
