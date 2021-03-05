@@ -8,6 +8,8 @@ The long-term plan is to move all the eyetracking capabilities from the Eyetrack
 * Live previews
 * UI
 * Manual editing and adjustments
+* View gaze overlaid on stimulus
+* Manually edit gaze positions
 
 ### Future items to add (most likely in this order)
 * Estimating calibration point positions
