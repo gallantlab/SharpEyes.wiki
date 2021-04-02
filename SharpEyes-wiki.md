@@ -6,7 +6,7 @@ Basically, a help section.
 
 [Mapping from pupil positions to gaze position](Mapping-Pupil-To-Gaze)
 
-[Viewing/Editing Gaze positions](View-Gaze)
+[Viewing/Editing Gaze positions](Viewing-Editing-Gaze-Positions)
 
 [FAQs](FAQs)
 
