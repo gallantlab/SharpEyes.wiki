@@ -1,1 +1,15 @@
-Welcome to the SharpEyes wiki!
+Basically, a help section.
+
+[Installation](Installation)
+
+[Finding Pupils](Finding-Pupils)
+
+[Mapping from pupil positions to gaze position](Mapping-Pupil-To-Gaze)
+
+[Viewing/Editing Gaze positions](View-Gaze)
+
+[FAQs](FAQs)
+
+[Controls reference](Controls-Reference)
+
+[Roadmap](Roadmap)
