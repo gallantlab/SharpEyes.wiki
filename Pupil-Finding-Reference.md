@@ -114,3 +114,6 @@ When you adjust the pupil size in one file, the position in the following frames
 The decay options give you pickers for picking N.
 
 **Automatically enter pupil edit mode on pause**: if checked, pupil edit mode will be automatically enabled when pupil finding is pause, either manually or automatically.
+
+## Calibration
+Just a skeleton right now. Does nothing.
