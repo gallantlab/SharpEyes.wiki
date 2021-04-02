@@ -1,0 +1,1 @@
+Mapping from pupil position in the video to gaze position in the stimulus.
