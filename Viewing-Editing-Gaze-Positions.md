@@ -7,7 +7,7 @@ SharpEyes offers a feature to view the gaze location overlaid on the stimulus fr
 4. (optional) if needed, set the "eyetracking FPS" value in the right-hand controls panel. Most eyetracking data are at 60 fps, and this is the default value.
 5. Find/Set the time at which the gaze position data starts. The gaze data never starts at the same time as the screencap, so we need to find the time in the stimulus video that the eyetracking starts. All gaze data has been trimmed to start at the beginning of the fMRI data runs. 
     - In the driving screencaps, the fMRI data starts are burned into the video. Press the "Auto find data start" button, and SharpEyes will automatically try to find the data start.
-    - Check that the start it found is correct. The fMRI data starts at the frame right before the screen turns to a flat gray. If SharpEyes did not find the correct frame, you will need to manually set it.
+    - Check that the start it found is correct. In the driving experiment, the fMRI data starts at the frame right before the screen turns to a flat gray. If SharpEyes did not find the correct frame, you will need to manually set it.
     - You can scrub through the video using either the buttons below the video, or using the scroll wheel. one notch on the wheel scrubs one frame. Once you have found the right frame, click "Set current as data start." The Keyframes box should be populated with three entries that correspond to:
         - the start time of the gaze data
         - the end of the eyetracking calibration time in the driving video (only meaningful if working with driving data)
