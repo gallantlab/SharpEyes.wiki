@@ -3,7 +3,7 @@ Both an installer and a portable version are available at the [releases](https:/
 
 ## Compiling
 - Clone the repo
-- Open the solution file in Visual Studio
+- Open the solution in Visual Studio
 - Let nuget do its thing
 - Build
 
