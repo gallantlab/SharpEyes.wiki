@@ -22,6 +22,9 @@ SharpEyes offers a feature to view the gaze location overlaid on the stimulus fr
 
 ### Controls
 **Space** : play/pause video
+
 **Mouse scroll** : scrub individual frames
+
 **❮❮**/**❯❯** : Go to previous/next keyframe
+
 **⮜**/**⮞** : Scrub individual frames.
