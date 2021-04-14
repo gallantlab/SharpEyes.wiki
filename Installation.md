@@ -9,4 +9,4 @@ This assumes some very basic knowledge of working in Visual Studio, but is alway
 - Build & run
 
 ## Non-Windows machines
-There are no active plans to support non-Windows machines.
+There are no active plans to natively support non-Windows machines. The two possible options are to port to Avalonia from WPF or wait on MAUI, but I don't have the bandwidth to do that right now.
