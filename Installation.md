@@ -9,4 +9,4 @@ This assumes some very basic knowledge of working in Visual Studio, but is alway
 - Build & run
 
 ## Non-Windows machines
-Run a VM. There are no plans to support non-Windows machines.
+There are no active plans to support non-Windows machines.
