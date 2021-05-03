@@ -16,3 +16,4 @@ The long-term plan is to move all the eyetracking capabilities from the Eyetrack
 * Interpolation from pupil video space to screen space
 * Outputting gaze location in screen space
 * Recentering frames to retinotopic coordinates
+* Moving UI to Avalonia
