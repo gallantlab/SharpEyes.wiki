@@ -9,4 +9,4 @@ This assumes some very basic knowledge of working in Visual Studio, but is alway
 - Build & run
 
 ## Non-Windows machines
-SharpEyes does not currently support non-Windows machines. Porting the UI to Avalonia to make it cross-platform with Linux is somewhere on the roadmap. There are no plans to support Mac OS.
+SharpEyes can run on Linux once you jump through some command-line hoops. There are no plans to support Mac OS, but I don't see why you can't get it working.
